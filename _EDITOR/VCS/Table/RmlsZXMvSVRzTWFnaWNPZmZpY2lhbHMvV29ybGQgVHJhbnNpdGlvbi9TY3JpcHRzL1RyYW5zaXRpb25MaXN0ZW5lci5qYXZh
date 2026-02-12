@@ -1,0 +1,1 @@
+{"dateModified":1467053129,"fileData":"package JAVARuntime;\n\n// Useful imports\nimport java.util.*;\nimport java.text.*;\nimport java.net.*;\nimport java.math.*;\nimport java.io.*;\nimport java.nio.*;\n\n/**\n * @Author \n*/\npublic interface TransitionListener { \n     public void onFinish();\n}\n","fileSizeBytes":246}

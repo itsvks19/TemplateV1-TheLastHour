@@ -1,0 +1,1 @@
+{"dateModified":1467053130,"fileData":"package JAVARuntime;\n\n// Useful imports\nimport java.util.*;\n\n/** @Author Lucas Leandro (ITsMagic Founder) */\npublic interface IFPPlayer { \n   void addWaterTrigger(Component comp);\n   void removeWaterTrigger(Component comp);\n   boolean isOnWater();\n}\n","fileSizeBytes":250}

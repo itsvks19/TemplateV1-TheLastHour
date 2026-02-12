@@ -1,0 +1,1 @@
+{"dateModified":1467053130,"fileData":"package JAVARuntime;\n\n/**\n * @Author Lucas Leandro (ITsMagic Founder)\n*/\npublic interface IFPController { \n   Vector2 getWalkDir();\n   Vector2 getSlideAxis();\n   boolean wantJump();\n   boolean wantRun();\n}\n","fileSizeBytes":206}

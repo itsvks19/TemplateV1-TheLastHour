@@ -1,0 +1,1 @@
+{"dateModified":1467053130,"fileData":"package JAVARuntime;\n\n// Useful imports\nimport java.util.*;\nimport java.text.*;\nimport java.net.*;\nimport java.math.*;\nimport java.io.*;\nimport java.nio.*;\n\n/** @Author Lucas Leandro (ITsMagic Founder) */\npublic enum FPSoundMaterialType {\n  CONCRETE,\n  WOOD,\n  GRASS,\n  WATER\n} \n","fileSizeBytes":279}

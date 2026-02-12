@@ -1,0 +1,1 @@
+{"dateModified":1467053130,"fileData":"package JAVARuntime;\n\n// Useful imports\nimport java.util.*;\n\n/** @Author Lucas Leandro (ITsMagic Founder) */\npublic interface IFPStepsEmitter {\n    void onWalk(float speed, PhysicsEntity physicsEntity, IFPPlayer player);\n    void addSoundDic(IFPSoundDic dic);\n    void prepareImmediate();\n} \n","fileSizeBytes":292}
